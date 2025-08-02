@@ -154,7 +154,12 @@
         <!-- Página de Login -->
         <div id="login" class="tab-content active">
             <h2>Login</h2>
-            <form action="#" method="POST">
+            <form action="{{ route('login') }}" method="POST">
+</html>
+
+
+
+                @csrf <!-- Adicione esta linha -->
                 <div class="input-group">
                     <label for="cpf">CPF</label>
                     <input type="text" id="cpf" name="cpf" placeholder="Digite seu CPF" required maxlength="14">
@@ -176,6 +181,7 @@
         <div id="esqueci-senha" class="tab-content">
             <h2>Redefinir Senha</h2>
             <form action="#" method="POST">
+                @csrf <!-- Adicione esta linha -->
                 <div class="input-group">
                     <label for="cpf-senha">Digite seu CPF</label>
                     <input type="text" id="cpf-senha" name="cpf-senha" placeholder="Digite seu CPF" required maxlength="14">
@@ -191,6 +197,7 @@
         <div id="criar-conta" class="tab-content">
             <h2>Criar Conta</h2>
             <form action="#" method="POST">
+                @csrf <!-- Adicione esta linha -->
                 <div class="input-group">
                     <label for="cpf-novo">Digite seu CPF</label>
                     <input type="text" id="cpf-novo" name="cpf-novo" placeholder="Digite seu CPF" required maxlength="14">
@@ -249,6 +256,3 @@
     </script>
 </body>
 </html>
-
-
-

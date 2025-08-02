@@ -45,4 +45,36 @@ class User extends Authenticatable
             'password' => 'hashed',
         ];
     }
+
+        /**
+     * Os impostos (taxes) lançados por este usuário.
+     */
+    public function taxes()
+    {
+        return $this->hasMany(\App\Models\Tax::class);
+    }
+
+    /**
+     * As entradas de contabilidade (accountings) deste usuário.
+     */
+    public function accountings()
+    {
+        return $this->hasMany(\App\Models\Accounting::class);
+    }
+
+    /**
+     * Os lançamentos financeiros (financials) deste usuário.
+     */
+    public function financials()
+    {
+        return $this->hasMany(\App\Models\Financial::class);
+    }
+
+    public function company()
+    {
+        return $this->belongsTo(Company::class);
+    }
+    // ————————————————————————————
+    // Outros métodos do modelo…
+    // ————————————————————————————
 }
